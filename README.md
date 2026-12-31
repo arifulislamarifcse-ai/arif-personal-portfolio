@@ -1,4 +1,4 @@
-# Personal Portfolio — Full-stack Assignment
+# Arif creation
 
 A responsive personal portfolio built with **Node.js, Express, SQLite, HTML, CSS and vanilla JavaScript**. It includes public portfolio sections, dynamic database-backed projects/articles/skills, a protected admin dashboard, contact inbox, basic analytics, Markdown article rendering with syntax-highlighted code blocks, image uploads, theme switching and GitHub repository integration.
 
